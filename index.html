@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OUR 2027 — A Letter to Us</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f0e8;
+    color: #514638;
+    font-family: Georgia, serif;
+    line-height: 1.9;
+}
+
+.cover {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.small {
+    letter-spacing: 5px;
+    font-size: 11px;
+    color: #9b8265;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(48px, 12vw, 85px);
+    font-weight: normal;
+    margin: 25px 0 5px;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #947d65;
+    font-size: 17px;
+}
+
+button {
+    margin-top: 40px;
+    padding: 14px 35px;
+    background: #665541;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8b755b;
+}
+
+section {
+    max-width: 680px;
+    margin: auto;
+    padding: 90px 28px;
+}
+
+.number {
+    color: #ad9273;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: normal;
+    margin: 12px 0 25px;
+}
+
+p {
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.line {
+    width: 45px;
+    height: 1px;
+    background: #b49b7d;
+    margin: 25px 0;
+}
+
+.card {
+    border: 1px solid #dfd3c2;
+    padding: 22px;
+    margin: 18px 0;
+    background: rgba(255,255,255,0.25);
+}
+
+.card h3 {
+    font-weight: normal;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 70px 25px;
+    background: #e9dfd1;
+}
+
+footer h2 {
+    font-style: italic;
+}
+
+.hidden {
+    display: none;
+}
+
+section, footer {
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:480px) {
+    section {
+        padding: 70px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<div class="cover">
+    <div class="small">A new chapter begins</div>
+    <h1>OUR 2027</h1>
+    <div class="subtitle">A Letter to Us</div>
+    <p style="margin-top:25px;">
+        Two hearts, one direction,<br>
+        and a future we build together.
+    </p>
+    <button onclick="openLetter()">OPEN OUR LETTER</button>
+</div>
+
+<div id="letter" class="hidden">
+
+<!-- INTRODUCTION -->
+<section>
+    <div class="number">01 — DEAR YOU</div>
+    <h2>To My Favorite Person</h2>
+    <div class="line"></div>
+
+    <p>
+        Sebelum tahun baru dimulai, ada sesuatu yang ingin aku
+        tuliskan untukmu.
+    </p>
+
+    <p>
+        Aku tidak tahu apa yang akan terjadi sepanjang 2027.
+        Mungkin akan ada banyak kebahagiaan, tantangan,
+        perbedaan pendapat, dan hal-hal yang tidak pernah kita
+        bayangkan sebelumnya.
+    </p>
+
+    <p>
+        Namun, satu hal yang aku harapkan adalah kita tetap
+        berjalan bersama, saling memahami, dan terus belajar
+        menjadi lebih baik.
+    </p>
+
+    <p>
+        Aku tidak mencari hubungan yang sempurna.
+        Aku hanya ingin hubungan yang terus diperjuangkan
+        oleh dua orang yang sama-sama ingin bertahan.
+    </p>
+</section>
+
+<!-- REFLECTION -->
+<section>
+    <div class="number">02 — LOOKING BACK</div>
+    <h2>What 2026 Taught Us</h2>
+    <div class="line"></div>
+
+    <p>
+        Terima kasih sudah menjadi bagian dari perjalanan hidupku
+        selama ini.
+    </p>
+
+    <p>
+        Dari setiap tawa, cerita, perdebatan, hingga masa-masa
+        sulit, aku belajar bahwa mencintai bukan hanya tentang
+        menikmati hari-hari bahagia.
+    </p>
+
+    <p>
+        Kita juga perlu belajar mendengarkan, memaafkan,
+        memahami, dan menerima kekurangan satu sama lain.
+    </p>
+</section>
+
+<!-- RESOLUTIONS -->
+<section>
+    <div class="number">03 — OUR RESOLUTIONS</div>
+    <h2>Things We Want to Build</h2>
+    <div class="line"></div>
+
+    <div class="card">
+        <h3>01. Personal Growth</h3>
+        <p>
+            Menjadi pribadi yang lebih dewasa, sabar,
+            bertanggung jawab, dan tidak berhenti berkembang.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>02. Financial Growth</h3>
+        <p>
+            Lebih disiplin mengatur keuangan, membangun tabungan,
+            dan mempersiapkan masa depan bersama.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>03. Relationship</h3>
+        <p>
+            Lebih terbuka dalam berkomunikasi, mengurangi ego,
+            dan tidak membiarkan masalah menjadi berlarut-larut.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>04. Health</h3>
+        <p>
+            Menjaga kesehatan, memperbaiki pola hidup,
+            dan saling mendukung untuk hidup lebih sehat.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>05. Our Future</h3>
+        <p>
+            Mempersiapkan kehidupan bersama dengan lebih matang,
+            termasuk impian membangun keluarga.
+        </p>
+    </div>
+</section>
+
+<!-- PROMISES -->
+<section>
+    <div class="number">04 — OUR PROMISES</div>
+    <h2>Promises to Each Other</h2>
+    <div class="line"></div>
+
+    <p>Di tahun 2027, aku ingin kita berusaha untuk:</p>
+
+    <p>♡ Tidak menjadikan ego sebagai pemenang dalam hubungan.</p>
+    <p>♡ Tidak saling menyakiti melalui kata-kata.</p>
+    <p>♡ Selalu jujur, bahkan ketika kenyataan tidak mudah.</p>
+    <p>♡ Saling mendukung impian masing-masing.</p>
+    <p>♡ Tidak membandingkan hubungan kita dengan orang lain.</p>
+    <p>♡ Tetap menjadi tempat pulang bagi satu sama lain.</p>
+</section>
+
+<!-- FUTURE -->
+<section>
+    <div class="number">05 — OUR FUTURE</div>
+    <h2>A Life We Dream Of</h2>
+    <div class="line"></div>
+
+    <p>
+        Aku berharap suatu hari nanti kita bisa melihat kembali
+        perjalanan ini dan tersenyum karena semua usaha yang
+        pernah kita lakukan.
+    </p>
+
+    <p>
+        Semoga setiap rencana yang kita susun hari ini menjadi
+        langkah kecil menuju kehidupan yang selama ini kita impikan.
+    </p>
+
+    <p>
+        Bukan tentang siapa yang lebih cepat mencapai sesuatu,
+        tetapi bagaimana kita bisa sampai ke tujuan tanpa
+        meninggalkan satu sama lain.
+    </p>
+</section>
+
+<!-- FINAL LETTER -->
+<footer>
+    <div class="number">06 — UNTIL WE MEET AGAIN</div>
+
+    <h2>Dear Us, December 31, 2027</h2>
+
+    <p>
+        Jika suatu hari nanti kita membaca kembali tulisan ini,
+        aku berharap kita sudah tumbuh jauh lebih baik.
+    </p>
+
+    <p>
+        Semoga ada banyak impian yang berhasil kita wujudkan,
+        banyak masalah yang berhasil kita lewati,
+        dan semakin banyak alasan untuk bersyukur.
+    </p>
+
+    <p>
+        Terima kasih sudah memilih untuk berjalan bersamaku.
+    </p>
+
+    <br>
+
+    <h2>Here's to us.</h2>
+
+    <p>With love, always.</p>
+
+    <div class="line" style="margin:30px auto;"></div>
+
+    <div class="small">OUR STORY CONTINUES — 2027</div>
+</footer>
+
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("letter").classList.remove("hidden");
+
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>
